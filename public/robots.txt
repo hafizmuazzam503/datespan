@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://datespan.pages.dev/sitemap.xml
